@@ -3,7 +3,7 @@ module github.com/0xble/eightsleep
 go 1.26.9
 
 require (
-	github.com/0xble/toolkit v0.1.11
+	github.com/0xble/toolkit v0.1.19
 	github.com/99designs/keyring v1.2.2
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	go.yaml.in/yaml/v3 v3.0.5
@@ -23,7 +23,7 @@ require (
 	github.com/segmentio/encoding v0.5.4 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	golang.org/x/oauth2 v0.35.0 // indirect
-	golang.org/x/sync v0.20.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.41.0 // indirect
 	golang.org/x/term v0.3.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
